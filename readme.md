@@ -4,8 +4,6 @@
 
 # The Doki Doki Literature Club API
 
-[![CI](https://github.com/UltiRequiem/ddlc_api/actions/workflows/ci.yml/badge.svg)](https://github.com/UltiRequiem/ddlc_api/actions/workflows/ci.yml)
-
 A REST API for the [Doki Doki Literature Club](https://ddlc.moe), The #1
 Psychological Horror Experience.
 
